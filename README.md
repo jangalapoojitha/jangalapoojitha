@@ -9,7 +9,7 @@ I'm an undergraduate exploring Artificial Intelligence & Data Science, based in 
 ### 🎓 Education
 
 **B.Tech, Artificial Intelligence & Data Science** — Vishnu Institute of Technology *(2023 – Present)*
-CGPA: 7.63
+CGPA: 7.7
 
 ---
 
